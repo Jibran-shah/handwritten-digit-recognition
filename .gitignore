@@ -1,0 +1,39 @@
+# Virtual environments
+venv/
+venv_*/
+.venv/
+env/
+
+
+data/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+.env.*
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary Gradio files
+gradio_temp/
+gradio_cached_examples/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Streamlit
+.streamlit/secrets.toml
